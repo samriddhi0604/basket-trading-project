@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints
+
+# VSCode
+.vscode/
+
+# Environment
+.env
+.venv/
+venv/
+ENV/
+
+# Data (ignore only raw/processed, but track sample_data.csv)
+data/raw/
+data/processed/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Logs
+*.log
+
+# Misc
+*.bak
+*.swp
+
+# Ignore workspace storage
+**/.idea/
+**/.mypy_cache/
+**/.ipynb_checkpoints/
+**/.cache/
+**/.tox/
+**/.pdm.toml
+**/.pdm.lock
+**/.history/
+**/.python-version
+**/.envrc
+**/.direnv
+**/.spyproject
+**/.ropeproject
+**/.coverage.*
+**/.hypothesis/
+**/.benchmarks/
+**/.nox/
+**/.env*
+**/.venv*
+**/env/
+**/ENV/
+**/venv/
+**/VENV/
+**/env.bak/
+**/venv.bak/

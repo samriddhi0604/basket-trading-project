@@ -1,0 +1,11 @@
+pandas
+numpy
+yfinance
+statsmodels
+scikit-optimize
+matplotlib
+seaborn
+plotly
+streamlit
+scipy
+optuna
